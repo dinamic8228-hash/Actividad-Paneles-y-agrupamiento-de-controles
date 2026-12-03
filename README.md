@@ -13,8 +13,24 @@ Todo está organizado en paneles y grupos para que se vea ordenado. Primero est�
 
 # Capturas
 Formulario al abrirlo:
-!Estado inicial
+
+![imagen alt](https://github.com/dinamic8228-hash/Examen-parcial-pr-ctico-/blob/27ace1da6341228454742f4a75b3bb821b77ee51/imagen_2026-12-03_173408041.png)
+
 Cálculo hecho con el ejemplo del plan Estándar, casillero y spinning pagando en efectivo. Dio RD$ 2,470.00 en total:
+
+![imagen alt](https://github.com/dinamic8228-hash/Examen-parcial-pr-ctico-/blob/27ace1da6341228454742f4a75b3bb821b77ee51/imagen_2026-12-03_173437653.png)
+
 !Cálculo realizado
+
+![imagen alt](https://github.com/dinamic8228-hash/Examen-parcial-pr-ctico-/blob/27ace1da6341228454742f4a75b3bb821b77ee51/imagen_2026-12-03_173450941.png)
+
+
 Mensaje cuando falta un dato:
-!Mensaje de validación
+
+![imagen alt](https://github.com/dinamic8228-hash/Examen-parcial-pr-ctico-/blob/9f440f73afb5effae941bc3ead21b6797e744961/imagen_2026-12-03_174353230.png)
+
+!Mensaje de validación:
+
+![imagen alt](https://github.com/dinamic8228-hash/Examen-parcial-pr-ctico-/blob/9f440f73afb5effae941bc3ead21b6797e744961/imagen_2026-12-03_174309583.png)
+
+
